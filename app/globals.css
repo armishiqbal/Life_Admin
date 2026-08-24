@@ -1,0 +1,163 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Stable Audio Design Tokens (Theme: Light / Warm Paper) */
+  --color-amber-pulse: #f9a916;
+  --color-lime-signal: #a0f32f;
+  --color-lavender-wash: #c4bae3;
+  --color-mustard-field: #e1ca46;
+  --color-sage-mist: #9fc2c7;
+  --color-khaki-paper: #e5dfc8;
+  --color-warm-canvas: #f4f1ec;
+  --color-pure-paper: #ffffff;
+  --color-pale-mist: #e2e2e7;
+  --color-hairline: #d2d1db;
+  --color-ink-stone: #27262b;
+  --color-charcoal: #000000;
+  --color-ash: #737170;
+}
+
+body {
+  background-color: #f4f1ec;
+  color: #27262b;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  letter-spacing: -0.0110em;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f4f1ec;
+}
+::-webkit-scrollbar-thumb {
+  background: #d2d1db;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #737170;
+}
+
+/* Stable Audio Card Surface (4px radius, pure paper white) */
+.stable-card {
+  background-color: #ffffff;
+  border: 1px solid #d2d1db;
+  border-radius: 4px;
+}
+
+.stable-card-interactive {
+  background-color: #ffffff;
+  border: 1px solid #d2d1db;
+  border-radius: 4px;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.stable-card-interactive:hover {
+  border-color: #27262b;
+}
+
+/* Primary Amber CTA Button (9999px pill, #f9a916, #000000 bold text) */
+.btn-stable-amber {
+  background-color: #f9a916;
+  color: #000000;
+  border-radius: 9999px;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 10px 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+.btn-stable-amber:hover {
+  background-color: #e59910;
+  transform: translateY(-1px);
+}
+
+/* Ghost / Outlined Button (9999px pill, white fill, 1px black border) */
+.btn-stable-ghost {
+  background-color: #ffffff;
+  color: #000000;
+  border: 1px solid #000000;
+  border-radius: 9999px;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 8px 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.btn-stable-ghost:hover {
+  background-color: #27262b;
+  color: #ffffff;
+}
+
+/* Dark Pill Button (9999px pill, #27262b, #ffffff bold text) */
+.btn-stable-dark {
+  background-color: #27262b;
+  color: #ffffff;
+  border-radius: 9999px;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 8px 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: background-color 0.15s ease;
+}
+.btn-stable-dark:hover {
+  background-color: #000000;
+}
+
+/* Form Input (4px radius, white surface, hairline border) */
+.stable-input {
+  background-color: #ffffff;
+  border: 1px solid #d2d1db;
+  border-radius: 4px;
+  color: #000000;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+.stable-input:focus {
+  border-color: #000000;
+  box-shadow: 0 0 0 1px #000000;
+}
+
+/* Tag Pill (9999px radius) */
+.stable-tag {
+  border-radius: 9999px;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 4px 12px;
+}
+
+/* Feature Panels */
+.panel-lavender {
+  background-color: #c4bae3;
+  color: #000000;
+}
+
+.panel-mustard {
+  background-color: #e1ca46;
+  color: #000000;
+}
+
+.panel-sage {
+  background-color: #9fc2c7;
+  color: #000000;
+}
+
+.panel-khaki {
+  background-color: #e5dfc8;
+  color: #000000;
+}
